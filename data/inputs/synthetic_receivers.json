@@ -1,0 +1,5582 @@
+[
+  {
+    "id": "confirm_0000",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          6777,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          4405,
+          30,
+          378,
+          2632,
+          3985,
+          3593,
+          253,
+          8233,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          6528,
+          30,
+          23388,
+          22247,
+          260,
+          14230,
+          3985,
+          30,
+          2322,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          10262,
+          22247,
+          260,
+          2632,
+          3985,
+          30,
+          378,
+          14230,
+          3985,
+          3593,
+          253,
+          5692,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          2322,
+          3593,
+          253
+        ],
+        "prompt": "Bob owns the yellow box. The yellow box contains a ball. The black box contains a ring. The orange box contains a shell. Grace owns the purple box. John owns the orange box. Jack owns the black box. The purple box contains a stone.\nThe box owned by John contains a",
+        "stem": "Bob owns the yellow box. The yellow box contains a ball. The black box contains a ring. The orange box contains a shell. Grace owns the purple box. John owns the orange box. Jack owns the black box. The purple box contains a stone.\nThe box owned by John",
+        "prefix": "Bob owns the yellow box. The yellow box contains a ball. The black box contains a ring. The orange box contains a shell. Grace owns the purple box. John owns the orange box. Jack owns the black box. The purple box contains a stone.\nThe box owned by",
+        "context": "Bob owns the yellow box. The yellow box contains a ball. The black box contains a ring. The orange box contains a shell. Grace owns the purple box. John owns the orange box. Jack owns the black box. The purple box contains a stone.\n",
+        "bridge": "orange",
+        "answer": "shell"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        30,
+        36
+      ]
+    },
+    "objects": [
+      "stone",
+      "ball",
+      "ring",
+      "shell"
+    ],
+    "cf_answer": "stone"
+  },
+  {
+    "id": "confirm_0001",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          4461,
+          8727,
+          3593,
+          253,
+          13269,
+          30,
+          20391,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          6606,
+          22247,
+          260,
+          5724,
+          8727,
+          30,
+          7014,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          6528,
+          30,
+          378,
+          5724,
+          8727,
+          3593,
+          253,
+          1863,
+          30,
+          10262,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          378,
+          14230,
+          8727,
+          3593,
+          253,
+          10976,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          6606,
+          3593,
+          253
+        ],
+        "prompt": "The blue bag contains a coin. Emma owns the purple bag. Carol owns the yellow bag. Frank owns the blue bag. The red bag contains a shell. The yellow bag contains a book. Jack owns the red bag. The purple bag contains a toy.\nThe bag owned by Carol contains a",
+        "stem": "The blue bag contains a coin. Emma owns the purple bag. Carol owns the yellow bag. Frank owns the blue bag. The red bag contains a shell. The yellow bag contains a book. Jack owns the red bag. The purple bag contains a toy.\nThe bag owned by Carol",
+        "prefix": "The blue bag contains a coin. Emma owns the purple bag. Carol owns the yellow bag. Frank owns the blue bag. The red bag contains a shell. The yellow bag contains a book. Jack owns the red bag. The purple bag contains a toy.\nThe bag owned by",
+        "context": "The blue bag contains a coin. Emma owns the purple bag. Carol owns the yellow bag. Frank owns the blue bag. The red bag contains a shell. The yellow bag contains a book. Jack owns the red bag. The purple bag contains a toy.\n",
+        "bridge": "yellow",
+        "answer": "book"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        16,
+        42
+      ]
+    },
+    "objects": [
+      "book",
+      "toy",
+      "shell",
+      "coin"
+    ],
+    "cf_answer": "shell"
+  },
+  {
+    "id": "confirm_0002",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          5724,
+          11831,
+          3593,
+          253,
+          1863,
+          30,
+          10262,
+          22247,
+          260,
+          2632,
+          11831,
+          30,
+          378,
+          14230,
+          11831,
+          3593,
+          253,
+          21967,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          8233,
+          30,
+          7014,
+          22247,
+          260,
+          5724,
+          11831,
+          30,
+          378,
+          2632,
+          11831,
+          3593,
+          253,
+          5692,
+          30,
+          6606,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          5099,
+          22247,
+          260,
+          14230,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          5099,
+          3593,
+          253
+        ],
+        "prompt": "The yellow basket contains a book. Jack owns the black basket. The purple basket contains a spoon. The orange basket contains a ring. Frank owns the yellow basket. The black basket contains a stone. Carol owns the orange basket. Mary owns the purple basket.\nThe basket owned by Mary contains a",
+        "stem": "The yellow basket contains a book. Jack owns the black basket. The purple basket contains a spoon. The orange basket contains a ring. Frank owns the yellow basket. The black basket contains a stone. Carol owns the orange basket. Mary owns the purple basket.\nThe basket owned by Mary",
+        "prefix": "The yellow basket contains a book. Jack owns the black basket. The purple basket contains a spoon. The orange basket contains a ring. Frank owns the yellow basket. The black basket contains a stone. Carol owns the orange basket. Mary owns the purple basket.\nThe basket owned by",
+        "context": "The yellow basket contains a book. Jack owns the black basket. The purple basket contains a spoon. The orange basket contains a ring. Frank owns the yellow basket. The black basket contains a stone. Carol owns the orange basket. Mary owns the purple basket.\n",
+        "bridge": "purple",
+        "answer": "spoon"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        43,
+        49
+      ]
+    },
+    "objects": [
+      "book",
+      "ring",
+      "stone",
+      "spoon"
+    ],
+    "cf_answer": "ring"
+  },
+  {
+    "id": "confirm_0003",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2537,
+          3985,
+          3593,
+          253,
+          4405,
+          30,
+          8363,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          21967,
+          30,
+          7014,
+          22247,
+          260,
+          2537,
+          3985,
+          30,
+          378,
+          14230,
+          3985,
+          3593,
+          253,
+          6528,
+          30,
+          2322,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          6661,
+          22247,
+          260,
+          14230,
+          3985,
+          30,
+          378,
+          2654,
+          3985,
+          3593,
+          253,
+          5692,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          2322,
+          3593,
+          253
+        ],
+        "prompt": "The white box contains a ball. Bob owns the yellow box. The yellow box contains a spoon. Frank owns the white box. The purple box contains a shell. John owns the green box. Henry owns the purple box. The green box contains a stone.\nThe box owned by John contains a",
+        "stem": "The white box contains a ball. Bob owns the yellow box. The yellow box contains a spoon. Frank owns the white box. The purple box contains a shell. John owns the green box. Henry owns the purple box. The green box contains a stone.\nThe box owned by John",
+        "prefix": "The white box contains a ball. Bob owns the yellow box. The yellow box contains a spoon. Frank owns the white box. The purple box contains a shell. John owns the green box. Henry owns the purple box. The green box contains a stone.\nThe box owned by",
+        "context": "The white box contains a ball. Bob owns the yellow box. The yellow box contains a spoon. Frank owns the white box. The purple box contains a shell. John owns the green box. Henry owns the purple box. The green box contains a stone.\n",
+        "bridge": "green",
+        "answer": "stone"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        10,
+        36
+      ]
+    },
+    "objects": [
+      "stone",
+      "shell",
+      "spoon",
+      "ball"
+    ],
+    "cf_answer": "spoon"
+  },
+  {
+    "id": "confirm_0004",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          5724,
+          8727,
+          3593,
+          253,
+          11977,
+          30,
+          19388,
+          22247,
+          260,
+          5724,
+          8727,
+          30,
+          8590,
+          22247,
+          260,
+          2632,
+          8727,
+          30,
+          5259,
+          22247,
+          260,
+          2537,
+          8727,
+          30,
+          378,
+          2632,
+          8727,
+          3593,
+          253,
+          7118,
+          30,
+          10262,
+          22247,
+          260,
+          10245,
+          8727,
+          30,
+          378,
+          2537,
+          8727,
+          3593,
+          253,
+          10976,
+          30,
+          378,
+          10245,
+          8727,
+          3593,
+          253,
+          4423,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          8590,
+          3593,
+          253
+        ],
+        "prompt": "The yellow bag contains a apple. Lucy owns the yellow bag. Alice owns the black bag. David owns the white bag. The black bag contains a cup. Jack owns the orange bag. The white bag contains a toy. The orange bag contains a pen.\nThe bag owned by Alice contains a",
+        "stem": "The yellow bag contains a apple. Lucy owns the yellow bag. Alice owns the black bag. David owns the white bag. The black bag contains a cup. Jack owns the orange bag. The white bag contains a toy. The orange bag contains a pen.\nThe bag owned by Alice",
+        "prefix": "The yellow bag contains a apple. Lucy owns the yellow bag. Alice owns the black bag. David owns the white bag. The black bag contains a cup. Jack owns the orange bag. The white bag contains a toy. The orange bag contains a pen.\nThe bag owned by",
+        "context": "The yellow bag contains a apple. Lucy owns the yellow bag. Alice owns the black bag. David owns the white bag. The black bag contains a cup. Jack owns the orange bag. The white bag contains a toy. The orange bag contains a pen.\n",
+        "bridge": "black",
+        "answer": "cup"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        16,
+        22
+      ]
+    },
+    "objects": [
+      "apple",
+      "cup",
+      "toy",
+      "pen"
+    ],
+    "cf_answer": "toy"
+  },
+  {
+    "id": "confirm_0005",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2537,
+          11831,
+          3593,
+          253,
+          8233,
+          30,
+          378,
+          5724,
+          11831,
+          3593,
+          253,
+          4423,
+          30,
+          378,
+          2654,
+          11831,
+          3593,
+          253,
+          21967,
+          30,
+          19388,
+          22247,
+          260,
+          2654,
+          11831,
+          30,
+          8363,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          10262,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          2322,
+          22247,
+          260,
+          5724,
+          11831,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          5692,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          8363,
+          3593,
+          253
+        ],
+        "prompt": "The white basket contains a ring. The yellow basket contains a pen. The green basket contains a spoon. Lucy owns the green basket. Bob owns the orange basket. Jack owns the white basket. John owns the yellow basket. The orange basket contains a stone.\nThe basket owned by Bob contains a",
+        "stem": "The white basket contains a ring. The yellow basket contains a pen. The green basket contains a spoon. Lucy owns the green basket. Bob owns the orange basket. Jack owns the white basket. John owns the yellow basket. The orange basket contains a stone.\nThe basket owned by Bob",
+        "prefix": "The white basket contains a ring. The yellow basket contains a pen. The green basket contains a spoon. Lucy owns the green basket. Bob owns the orange basket. Jack owns the white basket. John owns the yellow basket. The orange basket contains a stone.\nThe basket owned by",
+        "context": "The white basket contains a ring. The yellow basket contains a pen. The green basket contains a spoon. Lucy owns the green basket. Bob owns the orange basket. Jack owns the white basket. John owns the yellow basket. The orange basket contains a stone.\n",
+        "bridge": "orange",
+        "answer": "stone"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        24,
+        30
+      ]
+    },
+    "objects": [
+      "stone",
+      "spoon",
+      "ring",
+      "pen"
+    ],
+    "cf_answer": "spoon"
+  },
+  {
+    "id": "confirm_0006",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          55,
+          11617,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          8363,
+          22247,
+          260,
+          2537,
+          3985,
+          30,
+          10262,
+          22247,
+          260,
+          2382,
+          3985,
+          30,
+          378,
+          2382,
+          3985,
+          3593,
+          253,
+          4405,
+          30,
+          378,
+          2537,
+          3985,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          10976,
+          30,
+          6606,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          378,
+          2654,
+          3985,
+          3593,
+          253,
+          6528,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          6606,
+          3593,
+          253
+        ],
+        "prompt": "Grace owns the green box. Bob owns the white box. Jack owns the red box. The red box contains a ball. The white box contains a coin. The orange box contains a toy. Carol owns the orange box. The green box contains a shell.\nThe box owned by Carol contains a",
+        "stem": "Grace owns the green box. Bob owns the white box. Jack owns the red box. The red box contains a ball. The white box contains a coin. The orange box contains a toy. Carol owns the orange box. The green box contains a shell.\nThe box owned by Carol",
+        "prefix": "Grace owns the green box. Bob owns the white box. Jack owns the red box. The red box contains a ball. The white box contains a coin. The orange box contains a toy. Carol owns the orange box. The green box contains a shell.\nThe box owned by",
+        "context": "Grace owns the green box. Bob owns the white box. Jack owns the red box. The red box contains a ball. The white box contains a coin. The orange box contains a toy. Carol owns the orange box. The green box contains a shell.\n",
+        "bridge": "orange",
+        "answer": "toy"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        10,
+        43
+      ]
+    },
+    "objects": [
+      "coin",
+      "toy",
+      "ball",
+      "shell"
+    ],
+    "cf_answer": "coin"
+  },
+  {
+    "id": "confirm_0007",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          10809,
+          2432,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          378,
+          4461,
+          8727,
+          3593,
+          253,
+          4423,
+          30,
+          378,
+          14230,
+          8727,
+          3593,
+          253,
+          13095,
+          30,
+          7014,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          1863,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          8237,
+          30,
+          23388,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          2322,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          7014,
+          3593,
+          253
+        ],
+        "prompt": "Emma owns the green bag. The blue bag contains a pen. The purple bag contains a bell. Frank owns the blue bag. The green bag contains a book. The red bag contains a brush. Grace owns the red bag. John owns the purple bag.\nThe bag owned by Frank contains a",
+        "stem": "Emma owns the green bag. The blue bag contains a pen. The purple bag contains a bell. Frank owns the blue bag. The green bag contains a book. The red bag contains a brush. Grace owns the red bag. John owns the purple bag.\nThe bag owned by Frank",
+        "prefix": "Emma owns the green bag. The blue bag contains a pen. The purple bag contains a bell. Frank owns the blue bag. The green bag contains a book. The red bag contains a brush. Grace owns the red bag. John owns the purple bag.\nThe bag owned by",
+        "context": "Emma owns the green bag. The blue bag contains a pen. The purple bag contains a bell. Frank owns the blue bag. The green bag contains a book. The red bag contains a brush. Grace owns the red bag. John owns the purple bag.\n",
+        "bridge": "blue",
+        "answer": "pen"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        24,
+        50
+      ]
+    },
+    "objects": [
+      "pen",
+      "book",
+      "bell",
+      "brush"
+    ],
+    "cf_answer": "bell"
+  },
+  {
+    "id": "confirm_0008",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          14230,
+          11831,
+          3593,
+          253,
+          11977,
+          30,
+          378,
+          2382,
+          11831,
+          3593,
+          253,
+          6528,
+          30,
+          378,
+          2632,
+          11831,
+          3593,
+          253,
+          4423,
+          30,
+          20391,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          5259,
+          22247,
+          260,
+          2632,
+          11831,
+          30,
+          8363,
+          22247,
+          260,
+          14230,
+          11831,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          8237,
+          30,
+          6661,
+          22247,
+          260,
+          2382,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          20391,
+          3593,
+          253
+        ],
+        "prompt": "The purple basket contains a apple. The red basket contains a shell. The black basket contains a pen. Emma owns the orange basket. David owns the black basket. Bob owns the purple basket. The orange basket contains a brush. Henry owns the red basket.\nThe basket owned by Emma contains a",
+        "stem": "The purple basket contains a apple. The red basket contains a shell. The black basket contains a pen. Emma owns the orange basket. David owns the black basket. Bob owns the purple basket. The orange basket contains a brush. Henry owns the red basket.\nThe basket owned by Emma",
+        "prefix": "The purple basket contains a apple. The red basket contains a shell. The black basket contains a pen. Emma owns the orange basket. David owns the black basket. Bob owns the purple basket. The orange basket contains a brush. Henry owns the red basket.\nThe basket owned by",
+        "context": "The purple basket contains a apple. The red basket contains a shell. The black basket contains a pen. Emma owns the orange basket. David owns the black basket. Bob owns the purple basket. The orange basket contains a brush. Henry owns the red basket.\n",
+        "bridge": "orange",
+        "answer": "brush"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        24,
+        30
+      ]
+    },
+    "objects": [
+      "brush",
+      "pen",
+      "shell",
+      "apple"
+    ],
+    "cf_answer": "pen"
+  },
+  {
+    "id": "confirm_0009",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          5724,
+          3985,
+          3593,
+          253,
+          4405,
+          30,
+          5259,
+          22247,
+          260,
+          4461,
+          3985,
+          30,
+          378,
+          14230,
+          3985,
+          3593,
+          253,
+          11977,
+          30,
+          378,
+          4461,
+          3985,
+          3593,
+          253,
+          10976,
+          30,
+          10262,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          19388,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          6606,
+          22247,
+          260,
+          14230,
+          3985,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          13269,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          5259,
+          3593,
+          253
+        ],
+        "prompt": "The yellow box contains a ball. David owns the blue box. The purple box contains a apple. The blue box contains a toy. Jack owns the yellow box. Lucy owns the orange box. Carol owns the purple box. The orange box contains a coin.\nThe box owned by David contains a",
+        "stem": "The yellow box contains a ball. David owns the blue box. The purple box contains a apple. The blue box contains a toy. Jack owns the yellow box. Lucy owns the orange box. Carol owns the purple box. The orange box contains a coin.\nThe box owned by David",
+        "prefix": "The yellow box contains a ball. David owns the blue box. The purple box contains a apple. The blue box contains a toy. Jack owns the yellow box. Lucy owns the orange box. Carol owns the purple box. The orange box contains a coin.\nThe box owned by",
+        "context": "The yellow box contains a ball. David owns the blue box. The purple box contains a apple. The blue box contains a toy. Jack owns the yellow box. Lucy owns the orange box. Carol owns the purple box. The orange box contains a coin.\n",
+        "bridge": "blue",
+        "answer": "toy"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        10,
+        42
+      ]
+    },
+    "objects": [
+      "apple",
+      "toy",
+      "ball",
+      "coin"
+    ],
+    "cf_answer": "apple"
+  },
+  {
+    "id": "confirm_0010",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          9682,
+          22247,
+          260,
+          10245,
+          8727,
+          30,
+          8363,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          378,
+          14230,
+          8727,
+          3593,
+          253,
+          8237,
+          30,
+          378,
+          2537,
+          8727,
+          3593,
+          253,
+          21967,
+          30,
+          6661,
+          22247,
+          260,
+          2537,
+          8727,
+          30,
+          378,
+          10245,
+          8727,
+          3593,
+          253,
+          4423,
+          30,
+          5259,
+          22247,
+          260,
+          5724,
+          8727,
+          30,
+          378,
+          5724,
+          8727,
+          3593,
+          253,
+          1646,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          5259,
+          3593,
+          253
+        ],
+        "prompt": "John owns the orange bag. Bob owns the purple bag. The purple bag contains a brush. The white bag contains a spoon. Henry owns the white bag. The orange bag contains a pen. David owns the yellow bag. The yellow bag contains a key.\nThe bag owned by David contains a",
+        "stem": "John owns the orange bag. Bob owns the purple bag. The purple bag contains a brush. The white bag contains a spoon. Henry owns the white bag. The orange bag contains a pen. David owns the yellow bag. The yellow bag contains a key.\nThe bag owned by David",
+        "prefix": "John owns the orange bag. Bob owns the purple bag. The purple bag contains a brush. The white bag contains a spoon. Henry owns the white bag. The orange bag contains a pen. David owns the yellow bag. The yellow bag contains a key.\nThe bag owned by",
+        "context": "John owns the orange bag. Bob owns the purple bag. The purple bag contains a brush. The white bag contains a spoon. Henry owns the white bag. The orange bag contains a pen. David owns the yellow bag. The yellow bag contains a key.\n",
+        "bridge": "yellow",
+        "answer": "key"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        29,
+        42
+      ]
+    },
+    "objects": [
+      "pen",
+      "brush",
+      "spoon",
+      "key"
+    ],
+    "cf_answer": "spoon"
+  },
+  {
+    "id": "confirm_0011",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2382,
+          11831,
+          3593,
+          253,
+          4405,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          1646,
+          30,
+          6661,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          378,
+          2654,
+          11831,
+          3593,
+          253,
+          11977,
+          30,
+          5099,
+          22247,
+          260,
+          2382,
+          11831,
+          30,
+          19388,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          23388,
+          22247,
+          260,
+          2654,
+          11831,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          5692,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          5099,
+          3593,
+          253
+        ],
+        "prompt": "The red basket contains a ball. The orange basket contains a key. Henry owns the orange basket. The green basket contains a apple. Mary owns the red basket. Lucy owns the white basket. Grace owns the green basket. The white basket contains a stone.\nThe basket owned by Mary contains a",
+        "stem": "The red basket contains a ball. The orange basket contains a key. Henry owns the orange basket. The green basket contains a apple. Mary owns the red basket. Lucy owns the white basket. Grace owns the green basket. The white basket contains a stone.\nThe basket owned by Mary",
+        "prefix": "The red basket contains a ball. The orange basket contains a key. Henry owns the orange basket. The green basket contains a apple. Mary owns the red basket. Lucy owns the white basket. Grace owns the green basket. The white basket contains a stone.\nThe basket owned by",
+        "context": "The red basket contains a ball. The orange basket contains a key. Henry owns the orange basket. The green basket contains a apple. Mary owns the red basket. Lucy owns the white basket. Grace owns the green basket. The white basket contains a stone.\n",
+        "bridge": "red",
+        "answer": "ball"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        17,
+        30
+      ]
+    },
+    "objects": [
+      "stone",
+      "ball",
+      "key",
+      "apple"
+    ],
+    "cf_answer": "key"
+  },
+  {
+    "id": "confirm_0012",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2654,
+          3985,
+          3593,
+          253,
+          8237,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          6528,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          13269,
+          30,
+          20391,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          7014,
+          22247,
+          260,
+          4461,
+          3985,
+          30,
+          378,
+          4461,
+          3985,
+          3593,
+          253,
+          4423,
+          30,
+          8363,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          6606,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          20391,
+          3593,
+          253
+        ],
+        "prompt": "The green box contains a brush. The yellow box contains a shell. The orange box contains a coin. Emma owns the yellow box. Frank owns the blue box. The blue box contains a pen. Bob owns the orange box. Carol owns the green box.\nThe box owned by Emma contains a",
+        "stem": "The green box contains a brush. The yellow box contains a shell. The orange box contains a coin. Emma owns the yellow box. Frank owns the blue box. The blue box contains a pen. Bob owns the orange box. Carol owns the green box.\nThe box owned by Emma",
+        "prefix": "The green box contains a brush. The yellow box contains a shell. The orange box contains a coin. Emma owns the yellow box. Frank owns the blue box. The blue box contains a pen. Bob owns the orange box. Carol owns the green box.\nThe box owned by",
+        "context": "The green box contains a brush. The yellow box contains a shell. The orange box contains a coin. Emma owns the yellow box. Frank owns the blue box. The blue box contains a pen. Bob owns the orange box. Carol owns the green box.\n",
+        "bridge": "yellow",
+        "answer": "shell"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        24,
+        49
+      ]
+    },
+    "objects": [
+      "coin",
+      "brush",
+      "shell",
+      "pen"
+    ],
+    "cf_answer": "brush"
+  },
+  {
+    "id": "confirm_0013",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          35202,
+          105,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          7118,
+          30,
+          378,
+          5724,
+          8727,
+          3593,
+          253,
+          1646,
+          30,
+          8590,
+          22247,
+          260,
+          5724,
+          8727,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          21967,
+          30,
+          10262,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          378,
+          2537,
+          8727,
+          3593,
+          253,
+          8233,
+          30,
+          2322,
+          22247,
+          260,
+          2537,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          8590,
+          3593,
+          253
+        ],
+        "prompt": "Lucy owns the red bag. The green bag contains a cup. The yellow bag contains a key. Alice owns the yellow bag. The red bag contains a spoon. Jack owns the green bag. The white bag contains a ring. John owns the white bag.\nThe bag owned by Alice contains a",
+        "stem": "Lucy owns the red bag. The green bag contains a cup. The yellow bag contains a key. Alice owns the yellow bag. The red bag contains a spoon. Jack owns the green bag. The white bag contains a ring. John owns the white bag.\nThe bag owned by Alice",
+        "prefix": "Lucy owns the red bag. The green bag contains a cup. The yellow bag contains a key. Alice owns the yellow bag. The red bag contains a spoon. Jack owns the green bag. The white bag contains a ring. John owns the white bag.\nThe bag owned by",
+        "context": "Lucy owns the red bag. The green bag contains a cup. The yellow bag contains a key. Alice owns the yellow bag. The red bag contains a spoon. Jack owns the green bag. The white bag contains a ring. John owns the white bag.\n",
+        "bridge": "yellow",
+        "answer": "key"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        24,
+        50
+      ]
+    },
+    "objects": [
+      "cup",
+      "key",
+      "spoon",
+      "ring"
+    ],
+    "cf_answer": "ring"
+  },
+  {
+    "id": "confirm_0014",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          21070,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          6606,
+          22247,
+          260,
+          2382,
+          11831,
+          30,
+          378,
+          2382,
+          11831,
+          3593,
+          253,
+          4405,
+          30,
+          378,
+          2654,
+          11831,
+          3593,
+          253,
+          5692,
+          30,
+          7014,
+          22247,
+          260,
+          2654,
+          11831,
+          30,
+          23388,
+          22247,
+          260,
+          4461,
+          11831,
+          30,
+          378,
+          4461,
+          11831,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          8233,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          23388,
+          3593,
+          253
+        ],
+        "prompt": "David owns the white basket. Carol owns the red basket. The red basket contains a ball. The green basket contains a stone. Frank owns the green basket. Grace owns the blue basket. The blue basket contains a coin. The white basket contains a ring.\nThe basket owned by Grace contains a",
+        "stem": "David owns the white basket. Carol owns the red basket. The red basket contains a ball. The green basket contains a stone. Frank owns the green basket. Grace owns the blue basket. The blue basket contains a coin. The white basket contains a ring.\nThe basket owned by Grace",
+        "prefix": "David owns the white basket. Carol owns the red basket. The red basket contains a ball. The green basket contains a stone. Frank owns the green basket. Grace owns the blue basket. The blue basket contains a coin. The white basket contains a ring.\nThe basket owned by",
+        "context": "David owns the white basket. Carol owns the red basket. The red basket contains a ball. The green basket contains a stone. Frank owns the green basket. Grace owns the blue basket. The blue basket contains a coin. The white basket contains a ring.\n",
+        "bridge": "blue",
+        "answer": "coin"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        3,
+        35
+      ]
+    },
+    "objects": [
+      "stone",
+      "ring",
+      "coin",
+      "ball"
+    ],
+    "cf_answer": "ring"
+  },
+  {
+    "id": "confirm_0015",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2537,
+          3985,
+          3593,
+          253,
+          10976,
+          30,
+          20391,
+          22247,
+          260,
+          2537,
+          3985,
+          30,
+          6661,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          19388,
+          22247,
+          260,
+          2632,
+          3985,
+          30,
+          378,
+          4461,
+          3985,
+          3593,
+          253,
+          4423,
+          30,
+          378,
+          2632,
+          3985,
+          3593,
+          253,
+          13269,
+          30,
+          5099,
+          22247,
+          260,
+          4461,
+          3985,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          7118,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          20391,
+          3593,
+          253
+        ],
+        "prompt": "The white box contains a toy. Emma owns the white box. Henry owns the yellow box. Lucy owns the black box. The blue box contains a pen. The black box contains a coin. Mary owns the blue box. The yellow box contains a cup.\nThe box owned by Emma contains a",
+        "stem": "The white box contains a toy. Emma owns the white box. Henry owns the yellow box. Lucy owns the black box. The blue box contains a pen. The black box contains a coin. Mary owns the blue box. The yellow box contains a cup.\nThe box owned by Emma",
+        "prefix": "The white box contains a toy. Emma owns the white box. Henry owns the yellow box. Lucy owns the black box. The blue box contains a pen. The black box contains a coin. Mary owns the blue box. The yellow box contains a cup.\nThe box owned by",
+        "context": "The white box contains a toy. Emma owns the white box. Henry owns the yellow box. Lucy owns the black box. The blue box contains a pen. The black box contains a coin. Mary owns the blue box. The yellow box contains a cup.\n",
+        "bridge": "white",
+        "answer": "toy"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        10,
+        16
+      ]
+    },
+    "objects": [
+      "cup",
+      "pen",
+      "coin",
+      "toy"
+    ],
+    "cf_answer": "cup"
+  },
+  {
+    "id": "confirm_0016",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2632,
+          8727,
+          3593,
+          253,
+          4405,
+          30,
+          6661,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          8363,
+          22247,
+          260,
+          10245,
+          8727,
+          30,
+          5099,
+          22247,
+          260,
+          2632,
+          8727,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          8233,
+          30,
+          23388,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          7118,
+          30,
+          378,
+          10245,
+          8727,
+          3593,
+          253,
+          1863,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          5099,
+          3593,
+          253
+        ],
+        "prompt": "The black bag contains a ball. Henry owns the red bag. Bob owns the orange bag. Mary owns the black bag. The green bag contains a ring. Grace owns the green bag. The red bag contains a cup. The orange bag contains a book.\nThe bag owned by Mary contains a",
+        "stem": "The black bag contains a ball. Henry owns the red bag. Bob owns the orange bag. Mary owns the black bag. The green bag contains a ring. Grace owns the green bag. The red bag contains a cup. The orange bag contains a book.\nThe bag owned by Mary",
+        "prefix": "The black bag contains a ball. Henry owns the red bag. Bob owns the orange bag. Mary owns the black bag. The green bag contains a ring. Grace owns the green bag. The red bag contains a cup. The orange bag contains a book.\nThe bag owned by",
+        "context": "The black bag contains a ball. Henry owns the red bag. Bob owns the orange bag. Mary owns the black bag. The green bag contains a ring. Grace owns the green bag. The red bag contains a cup. The orange bag contains a book.\n",
+        "bridge": "black",
+        "answer": "ball"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        22,
+        35
+      ]
+    },
+    "objects": [
+      "ring",
+      "book",
+      "ball",
+      "cup"
+    ],
+    "cf_answer": "ring"
+  },
+  {
+    "id": "confirm_0017",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          55,
+          11617,
+          22247,
+          260,
+          5724,
+          11831,
+          30,
+          378,
+          5724,
+          11831,
+          3593,
+          253,
+          21967,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          10976,
+          30,
+          8590,
+          22247,
+          260,
+          14230,
+          11831,
+          30,
+          378,
+          14230,
+          11831,
+          3593,
+          253,
+          13269,
+          30,
+          20391,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          8233,
+          30,
+          2322,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          23388,
+          3593,
+          253
+        ],
+        "prompt": "Grace owns the yellow basket. The yellow basket contains a spoon. The orange basket contains a toy. Alice owns the purple basket. The purple basket contains a coin. Emma owns the white basket. The white basket contains a ring. John owns the orange basket.\nThe basket owned by Grace contains a",
+        "stem": "Grace owns the yellow basket. The yellow basket contains a spoon. The orange basket contains a toy. Alice owns the purple basket. The purple basket contains a coin. Emma owns the white basket. The white basket contains a ring. John owns the orange basket.\nThe basket owned by Grace",
+        "prefix": "Grace owns the yellow basket. The yellow basket contains a spoon. The orange basket contains a toy. Alice owns the purple basket. The purple basket contains a coin. Emma owns the white basket. The white basket contains a ring. John owns the orange basket.\nThe basket owned by",
+        "context": "Grace owns the yellow basket. The yellow basket contains a spoon. The orange basket contains a toy. Alice owns the purple basket. The purple basket contains a coin. Emma owns the white basket. The white basket contains a ring. John owns the orange basket.\n",
+        "bridge": "yellow",
+        "answer": "spoon"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        4,
+        24
+      ]
+    },
+    "objects": [
+      "toy",
+      "coin",
+      "ring",
+      "spoon"
+    ],
+    "cf_answer": "coin"
+  },
+  {
+    "id": "confirm_0018",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2654,
+          3985,
+          3593,
+          253,
+          7118,
+          30,
+          7014,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          378,
+          14230,
+          3985,
+          3593,
+          253,
+          1863,
+          30,
+          8363,
+          22247,
+          260,
+          14230,
+          3985,
+          30,
+          2322,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          5692,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          4423,
+          30,
+          19388,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          2322,
+          3593,
+          253
+        ],
+        "prompt": "The green box contains a cup. Frank owns the green box. The purple box contains a book. Bob owns the purple box. John owns the yellow box. The orange box contains a stone. The yellow box contains a pen. Lucy owns the orange box.\nThe box owned by John contains a",
+        "stem": "The green box contains a cup. Frank owns the green box. The purple box contains a book. Bob owns the purple box. John owns the yellow box. The orange box contains a stone. The yellow box contains a pen. Lucy owns the orange box.\nThe box owned by John",
+        "prefix": "The green box contains a cup. Frank owns the green box. The purple box contains a book. Bob owns the purple box. John owns the yellow box. The orange box contains a stone. The yellow box contains a pen. Lucy owns the orange box.\nThe box owned by",
+        "context": "The green box contains a cup. Frank owns the green box. The purple box contains a book. Bob owns the purple box. John owns the yellow box. The orange box contains a stone. The yellow box contains a pen. Lucy owns the orange box.\n",
+        "bridge": "yellow",
+        "answer": "pen"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        29,
+        49
+      ]
+    },
+    "objects": [
+      "cup",
+      "stone",
+      "pen",
+      "book"
+    ],
+    "cf_answer": "stone"
+  },
+  {
+    "id": "confirm_0019",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2632,
+          8727,
+          3593,
+          253,
+          7118,
+          30,
+          378,
+          10245,
+          8727,
+          3593,
+          253,
+          11977,
+          30,
+          20391,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          378,
+          4461,
+          8727,
+          3593,
+          253,
+          13269,
+          30,
+          10262,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          8363,
+          22247,
+          260,
+          10245,
+          8727,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          1863,
+          30,
+          7014,
+          22247,
+          260,
+          2632,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          7014,
+          3593,
+          253
+        ],
+        "prompt": "The black bag contains a cup. The orange bag contains a apple. Emma owns the red bag. The blue bag contains a coin. Jack owns the blue bag. Bob owns the orange bag. The red bag contains a book. Frank owns the black bag.\nThe bag owned by Frank contains a",
+        "stem": "The black bag contains a cup. The orange bag contains a apple. Emma owns the red bag. The blue bag contains a coin. Jack owns the blue bag. Bob owns the orange bag. The red bag contains a book. Frank owns the black bag.\nThe bag owned by Frank",
+        "prefix": "The black bag contains a cup. The orange bag contains a apple. Emma owns the red bag. The blue bag contains a coin. Jack owns the blue bag. Bob owns the orange bag. The red bag contains a book. Frank owns the black bag.\nThe bag owned by",
+        "context": "The black bag contains a cup. The orange bag contains a apple. Emma owns the red bag. The blue bag contains a coin. Jack owns the blue bag. Bob owns the orange bag. The red bag contains a book. Frank owns the black bag.\n",
+        "bridge": "black",
+        "answer": "cup"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        30,
+        49
+      ]
+    },
+    "objects": [
+      "cup",
+      "apple",
+      "coin",
+      "book"
+    ],
+    "cf_answer": "coin"
+  },
+  {
+    "id": "confirm_0020",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          10809,
+          2432,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          5099,
+          22247,
+          260,
+          5724,
+          11831,
+          30,
+          8363,
+          22247,
+          260,
+          2654,
+          11831,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          1646,
+          30,
+          378,
+          2654,
+          11831,
+          3593,
+          253,
+          11977,
+          30,
+          378,
+          4461,
+          11831,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          5724,
+          11831,
+          3593,
+          253,
+          1863,
+          30,
+          19388,
+          22247,
+          260,
+          4461,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          19388,
+          3593,
+          253
+        ],
+        "prompt": "Emma owns the orange basket. Mary owns the yellow basket. Bob owns the green basket. The orange basket contains a key. The green basket contains a apple. The blue basket contains a coin. The yellow basket contains a book. Lucy owns the blue basket.\nThe basket owned by Lucy contains a",
+        "stem": "Emma owns the orange basket. Mary owns the yellow basket. Bob owns the green basket. The orange basket contains a key. The green basket contains a apple. The blue basket contains a coin. The yellow basket contains a book. Lucy owns the blue basket.\nThe basket owned by Lucy",
+        "prefix": "Emma owns the orange basket. Mary owns the yellow basket. Bob owns the green basket. The orange basket contains a key. The green basket contains a apple. The blue basket contains a coin. The yellow basket contains a book. Lucy owns the blue basket.\nThe basket owned by",
+        "context": "Emma owns the orange basket. Mary owns the yellow basket. Bob owns the green basket. The orange basket contains a key. The green basket contains a apple. The blue basket contains a coin. The yellow basket contains a book. Lucy owns the blue basket.\n",
+        "bridge": "blue",
+        "answer": "coin"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        10,
+        50
+      ]
+    },
+    "objects": [
+      "key",
+      "apple",
+      "coin",
+      "book"
+    ],
+    "cf_answer": "book"
+  },
+  {
+    "id": "confirm_0021",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2632,
+          3985,
+          3593,
+          253,
+          4423,
+          30,
+          10262,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          21967,
+          30,
+          378,
+          2382,
+          3985,
+          3593,
+          253,
+          8237,
+          30,
+          6606,
+          22247,
+          260,
+          2632,
+          3985,
+          30,
+          6661,
+          22247,
+          260,
+          2382,
+          3985,
+          30,
+          8590,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          378,
+          2654,
+          3985,
+          3593,
+          253,
+          11977,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          8590,
+          3593,
+          253
+        ],
+        "prompt": "The black box contains a pen. Jack owns the green box. The yellow box contains a spoon. The red box contains a brush. Carol owns the black box. Henry owns the red box. Alice owns the yellow box. The green box contains a apple.\nThe box owned by Alice contains a",
+        "stem": "The black box contains a pen. Jack owns the green box. The yellow box contains a spoon. The red box contains a brush. Carol owns the black box. Henry owns the red box. Alice owns the yellow box. The green box contains a apple.\nThe box owned by Alice",
+        "prefix": "The black box contains a pen. Jack owns the green box. The yellow box contains a spoon. The red box contains a brush. Carol owns the black box. Henry owns the red box. Alice owns the yellow box. The green box contains a apple.\nThe box owned by",
+        "context": "The black box contains a pen. Jack owns the green box. The yellow box contains a spoon. The red box contains a brush. Carol owns the black box. Henry owns the red box. Alice owns the yellow box. The green box contains a apple.\n",
+        "bridge": "yellow",
+        "answer": "spoon"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        36,
+        42
+      ]
+    },
+    "objects": [
+      "apple",
+      "pen",
+      "brush",
+      "spoon"
+    ],
+    "cf_answer": "brush"
+  },
+  {
+    "id": "confirm_0022",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          25677,
+          22247,
+          260,
+          10245,
+          8727,
+          30,
+          378,
+          2537,
+          8727,
+          3593,
+          253,
+          4405,
+          30,
+          6606,
+          22247,
+          260,
+          2537,
+          8727,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          13095,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          5692,
+          30,
+          378,
+          10245,
+          8727,
+          3593,
+          253,
+          10976,
+          30,
+          8363,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          6661,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          6661,
+          3593,
+          253
+        ],
+        "prompt": "Frank owns the orange bag. The white bag contains a ball. Carol owns the white bag. The red bag contains a bell. The green bag contains a stone. The orange bag contains a toy. Bob owns the green bag. Henry owns the red bag.\nThe bag owned by Henry contains a",
+        "stem": "Frank owns the orange bag. The white bag contains a ball. Carol owns the white bag. The red bag contains a bell. The green bag contains a stone. The orange bag contains a toy. Bob owns the green bag. Henry owns the red bag.\nThe bag owned by Henry",
+        "prefix": "Frank owns the orange bag. The white bag contains a ball. Carol owns the white bag. The red bag contains a bell. The green bag contains a stone. The orange bag contains a toy. Bob owns the green bag. Henry owns the red bag.\nThe bag owned by",
+        "context": "Frank owns the orange bag. The white bag contains a ball. Carol owns the white bag. The red bag contains a bell. The green bag contains a stone. The orange bag contains a toy. Bob owns the green bag. Henry owns the red bag.\n",
+        "bridge": "red",
+        "answer": "bell"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        43,
+        49
+      ]
+    },
+    "objects": [
+      "bell",
+      "ball",
+      "stone",
+      "toy"
+    ],
+    "cf_answer": "stone"
+  },
+  {
+    "id": "confirm_0023",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          55,
+          11617,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          378,
+          2382,
+          11831,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          4461,
+          11831,
+          3593,
+          253,
+          1863,
+          30,
+          6661,
+          22247,
+          260,
+          4461,
+          11831,
+          30,
+          2322,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          4423,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          8233,
+          30,
+          6606,
+          22247,
+          260,
+          2382,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          6661,
+          3593,
+          253
+        ],
+        "prompt": "Grace owns the orange basket. The red basket contains a coin. The blue basket contains a book. Henry owns the blue basket. John owns the white basket. The orange basket contains a pen. The white basket contains a ring. Carol owns the red basket.\nThe basket owned by Henry contains a",
+        "stem": "Grace owns the orange basket. The red basket contains a coin. The blue basket contains a book. Henry owns the blue basket. John owns the white basket. The orange basket contains a pen. The white basket contains a ring. Carol owns the red basket.\nThe basket owned by Henry",
+        "prefix": "Grace owns the orange basket. The red basket contains a coin. The blue basket contains a book. Henry owns the blue basket. John owns the white basket. The orange basket contains a pen. The white basket contains a ring. Carol owns the red basket.\nThe basket owned by",
+        "context": "Grace owns the orange basket. The red basket contains a coin. The blue basket contains a book. Henry owns the blue basket. John owns the white basket. The orange basket contains a pen. The white basket contains a ring. Carol owns the red basket.\n",
+        "bridge": "blue",
+        "answer": "book"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        4,
+        24
+      ]
+    },
+    "objects": [
+      "pen",
+      "book",
+      "coin",
+      "ring"
+    ],
+    "cf_answer": "pen"
+  },
+  {
+    "id": "confirm_0024",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          32160,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          378,
+          2382,
+          3985,
+          3593,
+          253,
+          1863,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          5692,
+          30,
+          8363,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          23388,
+          22247,
+          260,
+          2382,
+          3985,
+          30,
+          20391,
+          22247,
+          260,
+          4461,
+          3985,
+          30,
+          378,
+          2654,
+          3985,
+          3593,
+          253,
+          21967,
+          30,
+          378,
+          4461,
+          3985,
+          3593,
+          253,
+          7118,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          8363,
+          3593,
+          253
+        ],
+        "prompt": "Jack owns the green box. The red box contains a book. The orange box contains a stone. Bob owns the orange box. Grace owns the red box. Emma owns the blue box. The green box contains a spoon. The blue box contains a cup.\nThe box owned by Bob contains a",
+        "stem": "Jack owns the green box. The red box contains a book. The orange box contains a stone. Bob owns the orange box. Grace owns the red box. Emma owns the blue box. The green box contains a spoon. The blue box contains a cup.\nThe box owned by Bob",
+        "prefix": "Jack owns the green box. The red box contains a book. The orange box contains a stone. Bob owns the orange box. Grace owns the red box. Emma owns the blue box. The green box contains a spoon. The blue box contains a cup.\nThe box owned by",
+        "context": "Jack owns the green box. The red box contains a book. The orange box contains a stone. Bob owns the orange box. Grace owns the red box. Emma owns the blue box. The green box contains a spoon. The blue box contains a cup.\n",
+        "bridge": "orange",
+        "answer": "stone"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        23,
+        29
+      ]
+    },
+    "objects": [
+      "cup",
+      "book",
+      "stone",
+      "spoon"
+    ],
+    "cf_answer": "book"
+  },
+  {
+    "id": "confirm_0025",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          25677,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          378,
+          5724,
+          8727,
+          3593,
+          253,
+          21967,
+          30,
+          378,
+          4461,
+          8727,
+          3593,
+          253,
+          8233,
+          30,
+          378,
+          14230,
+          8727,
+          3593,
+          253,
+          5692,
+          30,
+          378,
+          10245,
+          8727,
+          3593,
+          253,
+          8237,
+          30,
+          23388,
+          22247,
+          260,
+          5724,
+          8727,
+          30,
+          5259,
+          22247,
+          260,
+          10245,
+          8727,
+          30,
+          10262,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          7014,
+          3593,
+          253
+        ],
+        "prompt": "Frank owns the purple bag. The yellow bag contains a spoon. The blue bag contains a ring. The purple bag contains a stone. The orange bag contains a brush. Grace owns the yellow bag. David owns the orange bag. Jack owns the blue bag.\nThe bag owned by Frank contains a",
+        "stem": "Frank owns the purple bag. The yellow bag contains a spoon. The blue bag contains a ring. The purple bag contains a stone. The orange bag contains a brush. Grace owns the yellow bag. David owns the orange bag. Jack owns the blue bag.\nThe bag owned by Frank",
+        "prefix": "Frank owns the purple bag. The yellow bag contains a spoon. The blue bag contains a ring. The purple bag contains a stone. The orange bag contains a brush. Grace owns the yellow bag. David owns the orange bag. Jack owns the blue bag.\nThe bag owned by",
+        "context": "Frank owns the purple bag. The yellow bag contains a spoon. The blue bag contains a ring. The purple bag contains a stone. The orange bag contains a brush. Grace owns the yellow bag. David owns the orange bag. Jack owns the blue bag.\n",
+        "bridge": "purple",
+        "answer": "stone"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        3,
+        43
+      ]
+    },
+    "objects": [
+      "brush",
+      "stone",
+      "ring",
+      "spoon"
+    ],
+    "cf_answer": "brush"
+  },
+  {
+    "id": "confirm_0026",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          14230,
+          11831,
+          3593,
+          253,
+          10976,
+          30,
+          378,
+          4461,
+          11831,
+          3593,
+          253,
+          5692,
+          30,
+          19388,
+          22247,
+          260,
+          4461,
+          11831,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          6528,
+          30,
+          5099,
+          22247,
+          260,
+          14230,
+          11831,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          13095,
+          30,
+          7014,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          5259,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          5259,
+          3593,
+          253
+        ],
+        "prompt": "The purple basket contains a toy. The blue basket contains a stone. Lucy owns the blue basket. The white basket contains a shell. Mary owns the purple basket. The orange basket contains a bell. Frank owns the orange basket. David owns the white basket.\nThe basket owned by David contains a",
+        "stem": "The purple basket contains a toy. The blue basket contains a stone. Lucy owns the blue basket. The white basket contains a shell. Mary owns the purple basket. The orange basket contains a bell. Frank owns the orange basket. David owns the white basket.\nThe basket owned by David",
+        "prefix": "The purple basket contains a toy. The blue basket contains a stone. Lucy owns the blue basket. The white basket contains a shell. Mary owns the purple basket. The orange basket contains a bell. Frank owns the orange basket. David owns the white basket.\nThe basket owned by",
+        "context": "The purple basket contains a toy. The blue basket contains a stone. Lucy owns the blue basket. The white basket contains a shell. Mary owns the purple basket. The orange basket contains a bell. Frank owns the orange basket. David owns the white basket.\n",
+        "bridge": "white",
+        "answer": "shell"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        43,
+        49
+      ]
+    },
+    "objects": [
+      "bell",
+      "stone",
+      "toy",
+      "shell"
+    ],
+    "cf_answer": "bell"
+  },
+  {
+    "id": "confirm_0027",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          5724,
+          3985,
+          3593,
+          253,
+          8237,
+          30,
+          10262,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          6606,
+          22247,
+          260,
+          2632,
+          3985,
+          30,
+          378,
+          2654,
+          3985,
+          3593,
+          253,
+          5692,
+          30,
+          378,
+          14230,
+          3985,
+          3593,
+          253,
+          13269,
+          30,
+          7014,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          8363,
+          22247,
+          260,
+          14230,
+          3985,
+          30,
+          378,
+          2632,
+          3985,
+          3593,
+          253,
+          11977,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          7014,
+          3593,
+          253
+        ],
+        "prompt": "The yellow box contains a brush. Jack owns the yellow box. Carol owns the black box. The green box contains a stone. The purple box contains a coin. Frank owns the green box. Bob owns the purple box. The black box contains a apple.\nThe box owned by Frank contains a",
+        "stem": "The yellow box contains a brush. Jack owns the yellow box. Carol owns the black box. The green box contains a stone. The purple box contains a coin. Frank owns the green box. Bob owns the purple box. The black box contains a apple.\nThe box owned by Frank",
+        "prefix": "The yellow box contains a brush. Jack owns the yellow box. Carol owns the black box. The green box contains a stone. The purple box contains a coin. Frank owns the green box. Bob owns the purple box. The black box contains a apple.\nThe box owned by",
+        "context": "The yellow box contains a brush. Jack owns the yellow box. Carol owns the black box. The green box contains a stone. The purple box contains a coin. Frank owns the green box. Bob owns the purple box. The black box contains a apple.\n",
+        "bridge": "green",
+        "answer": "stone"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        10,
+        36
+      ]
+    },
+    "objects": [
+      "stone",
+      "coin",
+      "apple",
+      "brush"
+    ],
+    "cf_answer": "brush"
+  },
+  {
+    "id": "confirm_0028",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          14230,
+          8727,
+          3593,
+          253,
+          4423,
+          30,
+          23388,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          20391,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          6661,
+          22247,
+          260,
+          10245,
+          8727,
+          30,
+          8590,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          378,
+          4461,
+          8727,
+          3593,
+          253,
+          1646,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          11977,
+          30,
+          378,
+          10245,
+          8727,
+          3593,
+          253,
+          7118,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          8590,
+          3593,
+          253
+        ],
+        "prompt": "The purple bag contains a pen. Grace owns the purple bag. Emma owns the green bag. Henry owns the orange bag. Alice owns the blue bag. The blue bag contains a key. The green bag contains a apple. The orange bag contains a cup.\nThe bag owned by Alice contains a",
+        "stem": "The purple bag contains a pen. Grace owns the purple bag. Emma owns the green bag. Henry owns the orange bag. Alice owns the blue bag. The blue bag contains a key. The green bag contains a apple. The orange bag contains a cup.\nThe bag owned by Alice",
+        "prefix": "The purple bag contains a pen. Grace owns the purple bag. Emma owns the green bag. Henry owns the orange bag. Alice owns the blue bag. The blue bag contains a key. The green bag contains a apple. The orange bag contains a cup.\nThe bag owned by",
+        "context": "The purple bag contains a pen. Grace owns the purple bag. Emma owns the green bag. Henry owns the orange bag. Alice owns the blue bag. The blue bag contains a key. The green bag contains a apple. The orange bag contains a cup.\n",
+        "bridge": "blue",
+        "answer": "key"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        10,
+        28
+      ]
+    },
+    "objects": [
+      "cup",
+      "key",
+      "apple",
+      "pen"
+    ],
+    "cf_answer": "pen"
+  },
+  {
+    "id": "confirm_0029",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          25653,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          13095,
+          30,
+          6661,
+          22247,
+          260,
+          2382,
+          11831,
+          30,
+          8590,
+          22247,
+          260,
+          2632,
+          11831,
+          30,
+          8363,
+          22247,
+          260,
+          2654,
+          11831,
+          30,
+          378,
+          2654,
+          11831,
+          3593,
+          253,
+          11977,
+          30,
+          378,
+          2382,
+          11831,
+          3593,
+          253,
+          1646,
+          30,
+          378,
+          2632,
+          11831,
+          3593,
+          253,
+          10976,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          6661,
+          3593,
+          253
+        ],
+        "prompt": "Mary owns the white basket. The white basket contains a bell. Henry owns the red basket. Alice owns the black basket. Bob owns the green basket. The green basket contains a apple. The red basket contains a key. The black basket contains a toy.\nThe basket owned by Henry contains a",
+        "stem": "Mary owns the white basket. The white basket contains a bell. Henry owns the red basket. Alice owns the black basket. Bob owns the green basket. The green basket contains a apple. The red basket contains a key. The black basket contains a toy.\nThe basket owned by Henry",
+        "prefix": "Mary owns the white basket. The white basket contains a bell. Henry owns the red basket. Alice owns the black basket. Bob owns the green basket. The green basket contains a apple. The red basket contains a key. The black basket contains a toy.\nThe basket owned by",
+        "context": "Mary owns the white basket. The white basket contains a bell. Henry owns the red basket. Alice owns the black basket. Bob owns the green basket. The green basket contains a apple. The red basket contains a key. The black basket contains a toy.\n",
+        "bridge": "red",
+        "answer": "key"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        3,
+        16
+      ]
+    },
+    "objects": [
+      "apple",
+      "key",
+      "toy",
+      "bell"
+    ],
+    "cf_answer": "bell"
+  },
+  {
+    "id": "confirm_0030",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          35202,
+          105,
+          22247,
+          260,
+          2382,
+          3985,
+          30,
+          5099,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          378,
+          2632,
+          3985,
+          3593,
+          253,
+          8237,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          13095,
+          30,
+          7014,
+          22247,
+          260,
+          4461,
+          3985,
+          30,
+          378,
+          4461,
+          3985,
+          3593,
+          253,
+          5692,
+          30,
+          5259,
+          22247,
+          260,
+          2632,
+          3985,
+          30,
+          378,
+          2382,
+          3985,
+          3593,
+          253,
+          21967,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          7014,
+          3593,
+          253
+        ],
+        "prompt": "Lucy owns the red box. Mary owns the orange box. The black box contains a brush. The orange box contains a bell. Frank owns the blue box. The blue box contains a stone. David owns the black box. The red box contains a spoon.\nThe box owned by Frank contains a",
+        "stem": "Lucy owns the red box. Mary owns the orange box. The black box contains a brush. The orange box contains a bell. Frank owns the blue box. The blue box contains a stone. David owns the black box. The red box contains a spoon.\nThe box owned by Frank",
+        "prefix": "Lucy owns the red box. Mary owns the orange box. The black box contains a brush. The orange box contains a bell. Frank owns the blue box. The blue box contains a stone. David owns the black box. The red box contains a spoon.\nThe box owned by",
+        "context": "Lucy owns the red box. Mary owns the orange box. The black box contains a brush. The orange box contains a bell. Frank owns the blue box. The blue box contains a stone. David owns the black box. The red box contains a spoon.\n",
+        "bridge": "blue",
+        "answer": "stone"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        4,
+        30
+      ]
+    },
+    "objects": [
+      "bell",
+      "spoon",
+      "brush",
+      "stone"
+    ],
+    "cf_answer": "spoon"
+  },
+  {
+    "id": "confirm_0031",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          7356,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          1646,
+          30,
+          378,
+          2632,
+          8727,
+          3593,
+          253,
+          7118,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          13269,
+          30,
+          19388,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          378,
+          2537,
+          8727,
+          3593,
+          253,
+          6528,
+          30,
+          8363,
+          22247,
+          260,
+          2537,
+          8727,
+          30,
+          6606,
+          22247,
+          260,
+          2632,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          8590,
+          3593,
+          253
+        ],
+        "prompt": "Alice owns the red bag. The green bag contains a key. The black bag contains a cup. The red bag contains a coin. Lucy owns the green bag. The white bag contains a shell. Bob owns the white bag. Carol owns the black bag.\nThe bag owned by Alice contains a",
+        "stem": "Alice owns the red bag. The green bag contains a key. The black bag contains a cup. The red bag contains a coin. Lucy owns the green bag. The white bag contains a shell. Bob owns the white bag. Carol owns the black bag.\nThe bag owned by Alice",
+        "prefix": "Alice owns the red bag. The green bag contains a key. The black bag contains a cup. The red bag contains a coin. Lucy owns the green bag. The white bag contains a shell. Bob owns the white bag. Carol owns the black bag.\nThe bag owned by",
+        "context": "Alice owns the red bag. The green bag contains a key. The black bag contains a cup. The red bag contains a coin. Lucy owns the green bag. The white bag contains a shell. Bob owns the white bag. Carol owns the black bag.\n",
+        "bridge": "red",
+        "answer": "coin"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        3,
+        49
+      ]
+    },
+    "objects": [
+      "key",
+      "coin",
+      "shell",
+      "cup"
+    ],
+    "cf_answer": "cup"
+  },
+  {
+    "id": "confirm_0032",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          11811,
+          308,
+          22247,
+          260,
+          14230,
+          11831,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          4405,
+          30,
+          378,
+          5724,
+          11831,
+          3593,
+          253,
+          4423,
+          30,
+          2322,
+          22247,
+          260,
+          4461,
+          11831,
+          30,
+          378,
+          4461,
+          11831,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          14230,
+          11831,
+          3593,
+          253,
+          21967,
+          30,
+          5259,
+          22247,
+          260,
+          5724,
+          11831,
+          30,
+          7014,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          7014,
+          3593,
+          253
+        ],
+        "prompt": "Carol owns the purple basket. The white basket contains a ball. The yellow basket contains a pen. John owns the blue basket. The blue basket contains a coin. The purple basket contains a spoon. David owns the yellow basket. Frank owns the white basket.\nThe basket owned by Frank contains a",
+        "stem": "Carol owns the purple basket. The white basket contains a ball. The yellow basket contains a pen. John owns the blue basket. The blue basket contains a coin. The purple basket contains a spoon. David owns the yellow basket. Frank owns the white basket.\nThe basket owned by Frank",
+        "prefix": "Carol owns the purple basket. The white basket contains a ball. The yellow basket contains a pen. John owns the blue basket. The blue basket contains a coin. The purple basket contains a spoon. David owns the yellow basket. Frank owns the white basket.\nThe basket owned by",
+        "context": "Carol owns the purple basket. The white basket contains a ball. The yellow basket contains a pen. John owns the blue basket. The blue basket contains a coin. The purple basket contains a spoon. David owns the yellow basket. Frank owns the white basket.\n",
+        "bridge": "white",
+        "answer": "ball"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        4,
+        50
+      ]
+    },
+    "objects": [
+      "pen",
+      "coin",
+      "spoon",
+      "ball"
+    ],
+    "cf_answer": "spoon"
+  },
+  {
+    "id": "confirm_0033",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          55,
+          11617,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          7014,
+          22247,
+          260,
+          14230,
+          3985,
+          30,
+          378,
+          2654,
+          3985,
+          3593,
+          253,
+          13095,
+          30,
+          2322,
+          22247,
+          260,
+          2537,
+          3985,
+          30,
+          378,
+          14230,
+          3985,
+          3593,
+          253,
+          4405,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          6528,
+          30,
+          8590,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          378,
+          2537,
+          3985,
+          3593,
+          253,
+          11977,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          2322,
+          3593,
+          253
+        ],
+        "prompt": "Grace owns the green box. Frank owns the purple box. The green box contains a bell. John owns the white box. The purple box contains a ball. The orange box contains a shell. Alice owns the orange box. The white box contains a apple.\nThe box owned by John contains a",
+        "stem": "Grace owns the green box. Frank owns the purple box. The green box contains a bell. John owns the white box. The purple box contains a ball. The orange box contains a shell. Alice owns the orange box. The white box contains a apple.\nThe box owned by John",
+        "prefix": "Grace owns the green box. Frank owns the purple box. The green box contains a bell. John owns the white box. The purple box contains a ball. The orange box contains a shell. Alice owns the orange box. The white box contains a apple.\nThe box owned by",
+        "context": "Grace owns the green box. Frank owns the purple box. The green box contains a bell. John owns the white box. The purple box contains a ball. The orange box contains a shell. Alice owns the orange box. The white box contains a apple.\n",
+        "bridge": "white",
+        "answer": "apple"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        23,
+        43
+      ]
+    },
+    "objects": [
+      "ball",
+      "shell",
+      "bell",
+      "apple"
+    ],
+    "cf_answer": "shell"
+  },
+  {
+    "id": "confirm_0034",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          4461,
+          8727,
+          3593,
+          253,
+          8233,
+          30,
+          20391,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          378,
+          14230,
+          8727,
+          3593,
+          253,
+          1863,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          6528,
+          30,
+          6606,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          5259,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          4405,
+          30,
+          2322,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          20391,
+          3593,
+          253
+        ],
+        "prompt": "The blue bag contains a ring. Emma owns the blue bag. The purple bag contains a book. The green bag contains a shell. Carol owns the green bag. David owns the purple bag. The red bag contains a ball. John owns the red bag.\nThe bag owned by Emma contains a",
+        "stem": "The blue bag contains a ring. Emma owns the blue bag. The purple bag contains a book. The green bag contains a shell. Carol owns the green bag. David owns the purple bag. The red bag contains a ball. John owns the red bag.\nThe bag owned by Emma",
+        "prefix": "The blue bag contains a ring. Emma owns the blue bag. The purple bag contains a book. The green bag contains a shell. Carol owns the green bag. David owns the purple bag. The red bag contains a ball. John owns the red bag.\nThe bag owned by",
+        "context": "The blue bag contains a ring. Emma owns the blue bag. The purple bag contains a book. The green bag contains a shell. Carol owns the green bag. David owns the purple bag. The red bag contains a ball. John owns the red bag.\n",
+        "bridge": "blue",
+        "answer": "ring"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        10,
+        36
+      ]
+    },
+    "objects": [
+      "shell",
+      "book",
+      "ball",
+      "ring"
+    ],
+    "cf_answer": "book"
+  },
+  {
+    "id": "confirm_0035",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2537,
+          11831,
+          3593,
+          253,
+          13095,
+          30,
+          378,
+          4461,
+          11831,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          2382,
+          11831,
+          3593,
+          253,
+          10976,
+          30,
+          5259,
+          22247,
+          260,
+          4461,
+          11831,
+          30,
+          10262,
+          22247,
+          260,
+          2632,
+          11831,
+          30,
+          7014,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          20391,
+          22247,
+          260,
+          2382,
+          11831,
+          30,
+          378,
+          2632,
+          11831,
+          3593,
+          253,
+          6528,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          20391,
+          3593,
+          253
+        ],
+        "prompt": "The white basket contains a bell. The blue basket contains a coin. The red basket contains a toy. David owns the blue basket. Jack owns the black basket. Frank owns the white basket. Emma owns the red basket. The black basket contains a shell.\nThe basket owned by Emma contains a",
+        "stem": "The white basket contains a bell. The blue basket contains a coin. The red basket contains a toy. David owns the blue basket. Jack owns the black basket. Frank owns the white basket. Emma owns the red basket. The black basket contains a shell.\nThe basket owned by Emma",
+        "prefix": "The white basket contains a bell. The blue basket contains a coin. The red basket contains a toy. David owns the blue basket. Jack owns the black basket. Frank owns the white basket. Emma owns the red basket. The black basket contains a shell.\nThe basket owned by",
+        "context": "The white basket contains a bell. The blue basket contains a coin. The red basket contains a toy. David owns the blue basket. Jack owns the black basket. Frank owns the white basket. Emma owns the red basket. The black basket contains a shell.\n",
+        "bridge": "red",
+        "answer": "toy"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        24,
+        42
+      ]
+    },
+    "objects": [
+      "bell",
+      "coin",
+      "shell",
+      "toy"
+    ],
+    "cf_answer": "coin"
+  },
+  {
+    "id": "confirm_0036",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          9682,
+          22247,
+          260,
+          10245,
+          3985,
+          30,
+          378,
+          10245,
+          3985,
+          3593,
+          253,
+          10976,
+          30,
+          378,
+          2382,
+          3985,
+          3593,
+          253,
+          11977,
+          30,
+          10262,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          8363,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          6606,
+          22247,
+          260,
+          2382,
+          3985,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          4423,
+          30,
+          378,
+          2654,
+          3985,
+          3593,
+          253,
+          8237,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          2322,
+          3593,
+          253
+        ],
+        "prompt": "John owns the orange box. The orange box contains a toy. The red box contains a apple. Jack owns the yellow box. Bob owns the green box. Carol owns the red box. The yellow box contains a pen. The green box contains a brush.\nThe box owned by John contains a",
+        "stem": "John owns the orange box. The orange box contains a toy. The red box contains a apple. Jack owns the yellow box. Bob owns the green box. Carol owns the red box. The yellow box contains a pen. The green box contains a brush.\nThe box owned by John",
+        "prefix": "John owns the orange box. The orange box contains a toy. The red box contains a apple. Jack owns the yellow box. Bob owns the green box. Carol owns the red box. The yellow box contains a pen. The green box contains a brush.\nThe box owned by",
+        "context": "John owns the orange box. The orange box contains a toy. The red box contains a apple. Jack owns the yellow box. Bob owns the green box. Carol owns the red box. The yellow box contains a pen. The green box contains a brush.\n",
+        "bridge": "orange",
+        "answer": "toy"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        3,
+        23
+      ]
+    },
+    "objects": [
+      "apple",
+      "pen",
+      "toy",
+      "brush"
+    ],
+    "cf_answer": "pen"
+  },
+  {
+    "id": "confirm_0037",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          9682,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          378,
+          4461,
+          8727,
+          3593,
+          253,
+          7118,
+          30,
+          7014,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          378,
+          14230,
+          8727,
+          3593,
+          253,
+          6528,
+          30,
+          378,
+          2382,
+          8727,
+          3593,
+          253,
+          5692,
+          30,
+          5259,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          10262,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          8233,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          2322,
+          3593,
+          253
+        ],
+        "prompt": "John owns the blue bag. The blue bag contains a cup. Frank owns the purple bag. The purple bag contains a shell. The red bag contains a stone. David owns the green bag. Jack owns the red bag. The green bag contains a ring.\nThe bag owned by John contains a",
+        "stem": "John owns the blue bag. The blue bag contains a cup. Frank owns the purple bag. The purple bag contains a shell. The red bag contains a stone. David owns the green bag. Jack owns the red bag. The green bag contains a ring.\nThe bag owned by John",
+        "prefix": "John owns the blue bag. The blue bag contains a cup. Frank owns the purple bag. The purple bag contains a shell. The red bag contains a stone. David owns the green bag. Jack owns the red bag. The green bag contains a ring.\nThe bag owned by",
+        "context": "John owns the blue bag. The blue bag contains a cup. Frank owns the purple bag. The purple bag contains a shell. The red bag contains a stone. David owns the green bag. Jack owns the red bag. The green bag contains a ring.\n",
+        "bridge": "blue",
+        "answer": "cup"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        3,
+        36
+      ]
+    },
+    "objects": [
+      "shell",
+      "ring",
+      "stone",
+      "cup"
+    ],
+    "cf_answer": "ring"
+  },
+  {
+    "id": "confirm_0038",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          11811,
+          308,
+          22247,
+          260,
+          2632,
+          11831,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          4423,
+          30,
+          378,
+          2632,
+          11831,
+          3593,
+          253,
+          5692,
+          30,
+          378,
+          14230,
+          11831,
+          3593,
+          253,
+          10976,
+          30,
+          8590,
+          22247,
+          260,
+          14230,
+          11831,
+          30,
+          5259,
+          22247,
+          260,
+          4461,
+          11831,
+          30,
+          378,
+          4461,
+          11831,
+          3593,
+          253,
+          11977,
+          30,
+          2322,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          2322,
+          3593,
+          253
+        ],
+        "prompt": "Carol owns the black basket. The orange basket contains a pen. The black basket contains a stone. The purple basket contains a toy. Alice owns the purple basket. David owns the blue basket. The blue basket contains a apple. John owns the orange basket.\nThe basket owned by John contains a",
+        "stem": "Carol owns the black basket. The orange basket contains a pen. The black basket contains a stone. The purple basket contains a toy. Alice owns the purple basket. David owns the blue basket. The blue basket contains a apple. John owns the orange basket.\nThe basket owned by John",
+        "prefix": "Carol owns the black basket. The orange basket contains a pen. The black basket contains a stone. The purple basket contains a toy. Alice owns the purple basket. David owns the blue basket. The blue basket contains a apple. John owns the orange basket.\nThe basket owned by",
+        "context": "Carol owns the black basket. The orange basket contains a pen. The black basket contains a stone. The purple basket contains a toy. Alice owns the purple basket. David owns the blue basket. The blue basket contains a apple. John owns the orange basket.\n",
+        "bridge": "orange",
+        "answer": "pen"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        31,
+        50
+      ]
+    },
+    "objects": [
+      "toy",
+      "pen",
+      "apple",
+      "stone"
+    ],
+    "cf_answer": "toy"
+  },
+  {
+    "id": "confirm_0039",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          35202,
+          105,
+          22247,
+          260,
+          2654,
+          3985,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          10976,
+          30,
+          8363,
+          22247,
+          260,
+          4461,
+          3985,
+          30,
+          378,
+          2632,
+          3985,
+          3593,
+          253,
+          11977,
+          30,
+          7014,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          5259,
+          22247,
+          260,
+          2632,
+          3985,
+          30,
+          378,
+          2654,
+          3985,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          4461,
+          3985,
+          3593,
+          253,
+          13095,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          19388,
+          3593,
+          253
+        ],
+        "prompt": "Lucy owns the green box. The yellow box contains a toy. Bob owns the blue box. The black box contains a apple. Frank owns the yellow box. David owns the black box. The green box contains a coin. The blue box contains a bell.\nThe box owned by Lucy contains a",
+        "stem": "Lucy owns the green box. The yellow box contains a toy. Bob owns the blue box. The black box contains a apple. Frank owns the yellow box. David owns the black box. The green box contains a coin. The blue box contains a bell.\nThe box owned by Lucy",
+        "prefix": "Lucy owns the green box. The yellow box contains a toy. Bob owns the blue box. The black box contains a apple. Frank owns the yellow box. David owns the black box. The green box contains a coin. The blue box contains a bell.\nThe box owned by",
+        "context": "Lucy owns the green box. The yellow box contains a toy. Bob owns the blue box. The black box contains a apple. Frank owns the yellow box. David owns the black box. The green box contains a coin. The blue box contains a bell.\n",
+        "bridge": "green",
+        "answer": "coin"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        4,
+        36
+      ]
+    },
+    "objects": [
+      "bell",
+      "apple",
+      "toy",
+      "coin"
+    ],
+    "cf_answer": "apple"
+  },
+  {
+    "id": "confirm_0040",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2632,
+          8727,
+          3593,
+          253,
+          21967,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          8237,
+          30,
+          20391,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          10262,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          19388,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          8590,
+          22247,
+          260,
+          2632,
+          8727,
+          30,
+          378,
+          4461,
+          8727,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          14230,
+          8727,
+          3593,
+          253,
+          10976,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          8590,
+          3593,
+          253
+        ],
+        "prompt": "The black bag contains a spoon. The green bag contains a brush. Emma owns the green bag. Jack owns the blue bag. Lucy owns the purple bag. Alice owns the black bag. The blue bag contains a coin. The purple bag contains a toy.\nThe bag owned by Alice contains a",
+        "stem": "The black bag contains a spoon. The green bag contains a brush. Emma owns the green bag. Jack owns the blue bag. Lucy owns the purple bag. Alice owns the black bag. The blue bag contains a coin. The purple bag contains a toy.\nThe bag owned by Alice",
+        "prefix": "The black bag contains a spoon. The green bag contains a brush. Emma owns the green bag. Jack owns the blue bag. Lucy owns the purple bag. Alice owns the black bag. The blue bag contains a coin. The purple bag contains a toy.\nThe bag owned by",
+        "context": "The black bag contains a spoon. The green bag contains a brush. Emma owns the green bag. Jack owns the blue bag. Lucy owns the purple bag. Alice owns the black bag. The blue bag contains a coin. The purple bag contains a toy.\n",
+        "bridge": "black",
+        "answer": "spoon"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        17,
+        35
+      ]
+    },
+    "objects": [
+      "spoon",
+      "brush",
+      "toy",
+      "coin"
+    ],
+    "cf_answer": "brush"
+  },
+  {
+    "id": "confirm_0041",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2382,
+          11831,
+          3593,
+          253,
+          6528,
+          30,
+          8363,
+          22247,
+          260,
+          5724,
+          11831,
+          30,
+          378,
+          5724,
+          11831,
+          3593,
+          253,
+          7118,
+          30,
+          378,
+          2632,
+          11831,
+          3593,
+          253,
+          5692,
+          30,
+          8590,
+          22247,
+          260,
+          2632,
+          11831,
+          30,
+          19388,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          11977,
+          30,
+          5259,
+          22247,
+          260,
+          2382,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          5259,
+          3593,
+          253
+        ],
+        "prompt": "The red basket contains a shell. Bob owns the yellow basket. The yellow basket contains a cup. The black basket contains a stone. Alice owns the black basket. Lucy owns the orange basket. The orange basket contains a apple. David owns the red basket.\nThe basket owned by David contains a",
+        "stem": "The red basket contains a shell. Bob owns the yellow basket. The yellow basket contains a cup. The black basket contains a stone. Alice owns the black basket. Lucy owns the orange basket. The orange basket contains a apple. David owns the red basket.\nThe basket owned by David",
+        "prefix": "The red basket contains a shell. Bob owns the yellow basket. The yellow basket contains a cup. The black basket contains a stone. Alice owns the black basket. Lucy owns the orange basket. The orange basket contains a apple. David owns the red basket.\nThe basket owned by",
+        "context": "The red basket contains a shell. Bob owns the yellow basket. The yellow basket contains a cup. The black basket contains a stone. Alice owns the black basket. Lucy owns the orange basket. The orange basket contains a apple. David owns the red basket.\n",
+        "bridge": "red",
+        "answer": "shell"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        10,
+        49
+      ]
+    },
+    "objects": [
+      "cup",
+      "stone",
+      "apple",
+      "shell"
+    ],
+    "cf_answer": "cup"
+  },
+  {
+    "id": "confirm_0042",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          10809,
+          2432,
+          22247,
+          260,
+          14230,
+          3985,
+          30,
+          23388,
+          22247,
+          260,
+          2632,
+          3985,
+          30,
+          6661,
+          22247,
+          260,
+          2537,
+          3985,
+          30,
+          378,
+          14230,
+          3985,
+          3593,
+          253,
+          1646,
+          30,
+          5099,
+          22247,
+          260,
+          4461,
+          3985,
+          30,
+          378,
+          4461,
+          3985,
+          3593,
+          253,
+          7118,
+          30,
+          378,
+          2537,
+          3985,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          2632,
+          3985,
+          3593,
+          253,
+          1863,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          20391,
+          3593,
+          253
+        ],
+        "prompt": "Emma owns the purple box. Grace owns the black box. Henry owns the white box. The purple box contains a key. Mary owns the blue box. The blue box contains a cup. The white box contains a coin. The black box contains a book.\nThe box owned by Emma contains a",
+        "stem": "Emma owns the purple box. Grace owns the black box. Henry owns the white box. The purple box contains a key. Mary owns the blue box. The blue box contains a cup. The white box contains a coin. The black box contains a book.\nThe box owned by Emma",
+        "prefix": "Emma owns the purple box. Grace owns the black box. Henry owns the white box. The purple box contains a key. Mary owns the blue box. The blue box contains a cup. The white box contains a coin. The black box contains a book.\nThe box owned by",
+        "context": "Emma owns the purple box. Grace owns the black box. Henry owns the white box. The purple box contains a key. Mary owns the blue box. The blue box contains a cup. The white box contains a coin. The black box contains a book.\n",
+        "bridge": "purple",
+        "answer": "key"
+      }
+    },
+    "sites": {
+      "anchor": [
+        58
+      ],
+      "query_prefix": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "query_tail": [
+        59,
+        60
+      ],
+      "final": [
+        60
+      ],
+      "query_all": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "ownership_evidence": [
+        4,
+        10
+      ]
+    },
+    "objects": [
+      "coin",
+      "key",
+      "book",
+      "cup"
+    ],
+    "cf_answer": "book"
+  },
+  {
+    "id": "confirm_0043",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          9682,
+          22247,
+          260,
+          2632,
+          8727,
+          30,
+          378,
+          2632,
+          8727,
+          3593,
+          253,
+          1646,
+          30,
+          10262,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          378,
+          10245,
+          8727,
+          3593,
+          253,
+          4405,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          6528,
+          30,
+          378,
+          14230,
+          8727,
+          3593,
+          253,
+          8237,
+          30,
+          8590,
+          22247,
+          260,
+          10245,
+          8727,
+          30,
+          7014,
+          22247,
+          260,
+          14230,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          7014,
+          3593,
+          253
+        ],
+        "prompt": "John owns the black bag. The black bag contains a key. Jack owns the green bag. The orange bag contains a ball. The green bag contains a shell. The purple bag contains a brush. Alice owns the orange bag. Frank owns the purple bag.\nThe bag owned by Frank contains a",
+        "stem": "John owns the black bag. The black bag contains a key. Jack owns the green bag. The orange bag contains a ball. The green bag contains a shell. The purple bag contains a brush. Alice owns the orange bag. Frank owns the purple bag.\nThe bag owned by Frank",
+        "prefix": "John owns the black bag. The black bag contains a key. Jack owns the green bag. The orange bag contains a ball. The green bag contains a shell. The purple bag contains a brush. Alice owns the orange bag. Frank owns the purple bag.\nThe bag owned by",
+        "context": "John owns the black bag. The black bag contains a key. Jack owns the green bag. The orange bag contains a ball. The green bag contains a shell. The purple bag contains a brush. Alice owns the orange bag. Frank owns the purple bag.\n",
+        "bridge": "purple",
+        "answer": "brush"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        16,
+        49
+      ]
+    },
+    "objects": [
+      "shell",
+      "key",
+      "ball",
+      "brush"
+    ],
+    "cf_answer": "shell"
+  },
+  {
+    "id": "confirm_0044",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          6777,
+          22247,
+          260,
+          2654,
+          11831,
+          30,
+          19388,
+          22247,
+          260,
+          5724,
+          11831,
+          30,
+          378,
+          5724,
+          11831,
+          3593,
+          253,
+          21967,
+          30,
+          378,
+          14230,
+          11831,
+          3593,
+          253,
+          4423,
+          30,
+          2322,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          10976,
+          30,
+          6606,
+          22247,
+          260,
+          14230,
+          11831,
+          30,
+          378,
+          2654,
+          11831,
+          3593,
+          253,
+          4405,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          8363,
+          3593,
+          253
+        ],
+        "prompt": "Bob owns the green basket. Lucy owns the yellow basket. The yellow basket contains a spoon. The purple basket contains a pen. John owns the white basket. The white basket contains a toy. Carol owns the purple basket. The green basket contains a ball.\nThe basket owned by Bob contains a",
+        "stem": "Bob owns the green basket. Lucy owns the yellow basket. The yellow basket contains a spoon. The purple basket contains a pen. John owns the white basket. The white basket contains a toy. Carol owns the purple basket. The green basket contains a ball.\nThe basket owned by Bob",
+        "prefix": "Bob owns the green basket. Lucy owns the yellow basket. The yellow basket contains a spoon. The purple basket contains a pen. John owns the white basket. The white basket contains a toy. Carol owns the purple basket. The green basket contains a ball.\nThe basket owned by",
+        "context": "Bob owns the green basket. Lucy owns the yellow basket. The yellow basket contains a spoon. The purple basket contains a pen. John owns the white basket. The white basket contains a toy. Carol owns the purple basket. The green basket contains a ball.\n",
+        "bridge": "green",
+        "answer": "ball"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        3,
+        9
+      ]
+    },
+    "objects": [
+      "spoon",
+      "ball",
+      "pen",
+      "toy"
+    ],
+    "cf_answer": "spoon"
+  },
+  {
+    "id": "confirm_0045",
+    "split": "confirm",
+    "template": "box",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2632,
+          3985,
+          3593,
+          253,
+          4405,
+          30,
+          2322,
+          22247,
+          260,
+          5724,
+          3985,
+          30,
+          5099,
+          22247,
+          260,
+          2382,
+          3985,
+          30,
+          378,
+          2382,
+          3985,
+          3593,
+          253,
+          5692,
+          30,
+          378,
+          5724,
+          3985,
+          3593,
+          253,
+          13269,
+          30,
+          6661,
+          22247,
+          260,
+          14230,
+          3985,
+          30,
+          5259,
+          22247,
+          260,
+          2632,
+          3985,
+          30,
+          378,
+          14230,
+          3985,
+          3593,
+          253,
+          13095,
+          30,
+          198,
+          504,
+          3985,
+          9394,
+          411,
+          6661,
+          3593,
+          253
+        ],
+        "prompt": "The black box contains a ball. John owns the yellow box. Mary owns the red box. The red box contains a stone. The yellow box contains a coin. Henry owns the purple box. David owns the black box. The purple box contains a bell.\nThe box owned by Henry contains a",
+        "stem": "The black box contains a ball. John owns the yellow box. Mary owns the red box. The red box contains a stone. The yellow box contains a coin. Henry owns the purple box. David owns the black box. The purple box contains a bell.\nThe box owned by Henry",
+        "prefix": "The black box contains a ball. John owns the yellow box. Mary owns the red box. The red box contains a stone. The yellow box contains a coin. Henry owns the purple box. David owns the black box. The purple box contains a bell.\nThe box owned by",
+        "context": "The black box contains a ball. John owns the yellow box. Mary owns the red box. The red box contains a stone. The yellow box contains a coin. Henry owns the purple box. David owns the black box. The purple box contains a bell.\n",
+        "bridge": "purple",
+        "answer": "bell"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        16,
+        36
+      ]
+    },
+    "objects": [
+      "stone",
+      "bell",
+      "coin",
+      "ball"
+    ],
+    "cf_answer": "stone"
+  },
+  {
+    "id": "confirm_0046",
+    "split": "confirm",
+    "template": "bag",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          504,
+          2382,
+          8727,
+          3593,
+          253,
+          21967,
+          30,
+          19388,
+          22247,
+          260,
+          2382,
+          8727,
+          30,
+          378,
+          4461,
+          8727,
+          3593,
+          253,
+          6528,
+          30,
+          8590,
+          22247,
+          260,
+          5724,
+          8727,
+          30,
+          6661,
+          22247,
+          260,
+          2654,
+          8727,
+          30,
+          378,
+          2654,
+          8727,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          5724,
+          8727,
+          3593,
+          253,
+          10976,
+          30,
+          7014,
+          22247,
+          260,
+          4461,
+          8727,
+          30,
+          198,
+          504,
+          8727,
+          9394,
+          411,
+          6661,
+          3593,
+          253
+        ],
+        "prompt": "The red bag contains a spoon. Lucy owns the red bag. The blue bag contains a shell. Alice owns the yellow bag. Henry owns the green bag. The green bag contains a coin. The yellow bag contains a toy. Frank owns the blue bag.\nThe bag owned by Henry contains a",
+        "stem": "The red bag contains a spoon. Lucy owns the red bag. The blue bag contains a shell. Alice owns the yellow bag. Henry owns the green bag. The green bag contains a coin. The yellow bag contains a toy. Frank owns the blue bag.\nThe bag owned by Henry",
+        "prefix": "The red bag contains a spoon. Lucy owns the red bag. The blue bag contains a shell. Alice owns the yellow bag. Henry owns the green bag. The green bag contains a coin. The yellow bag contains a toy. Frank owns the blue bag.\nThe bag owned by",
+        "context": "The red bag contains a spoon. Lucy owns the red bag. The blue bag contains a shell. Alice owns the yellow bag. Henry owns the green bag. The green bag contains a coin. The yellow bag contains a toy. Frank owns the blue bag.\n",
+        "bridge": "green",
+        "answer": "coin"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        23,
+        29
+      ]
+    },
+    "objects": [
+      "shell",
+      "spoon",
+      "toy",
+      "coin"
+    ],
+    "cf_answer": "toy"
+  },
+  {
+    "id": "confirm_0047",
+    "split": "confirm",
+    "template": "basket",
+    "worlds": {
+      "receiver": {
+        "ids": [
+          25677,
+          22247,
+          260,
+          4461,
+          11831,
+          30,
+          378,
+          2537,
+          11831,
+          3593,
+          253,
+          8233,
+          30,
+          378,
+          5724,
+          11831,
+          3593,
+          253,
+          13269,
+          30,
+          378,
+          4461,
+          11831,
+          3593,
+          253,
+          6528,
+          30,
+          19388,
+          22247,
+          260,
+          2537,
+          11831,
+          30,
+          378,
+          10245,
+          11831,
+          3593,
+          253,
+          4423,
+          30,
+          5099,
+          22247,
+          260,
+          10245,
+          11831,
+          30,
+          10262,
+          22247,
+          260,
+          5724,
+          11831,
+          30,
+          198,
+          504,
+          11831,
+          9394,
+          411,
+          5099,
+          3593,
+          253
+        ],
+        "prompt": "Frank owns the blue basket. The white basket contains a ring. The yellow basket contains a coin. The blue basket contains a shell. Lucy owns the white basket. The orange basket contains a pen. Mary owns the orange basket. Jack owns the yellow basket.\nThe basket owned by Mary contains a",
+        "stem": "Frank owns the blue basket. The white basket contains a ring. The yellow basket contains a coin. The blue basket contains a shell. Lucy owns the white basket. The orange basket contains a pen. Mary owns the orange basket. Jack owns the yellow basket.\nThe basket owned by Mary",
+        "prefix": "Frank owns the blue basket. The white basket contains a ring. The yellow basket contains a coin. The blue basket contains a shell. Lucy owns the white basket. The orange basket contains a pen. Mary owns the orange basket. Jack owns the yellow basket.\nThe basket owned by",
+        "context": "Frank owns the blue basket. The white basket contains a ring. The yellow basket contains a coin. The blue basket contains a shell. Lucy owns the white basket. The orange basket contains a pen. Mary owns the orange basket. Jack owns the yellow basket.\n",
+        "bridge": "orange",
+        "answer": "pen"
+      }
+    },
+    "sites": {
+      "anchor": [
+        57
+      ],
+      "query_prefix": [
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "query_tail": [
+        58,
+        59
+      ],
+      "final": [
+        59
+      ],
+      "query_all": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "ownership_evidence": [
+        43,
+        49
+      ]
+    },
+    "objects": [
+      "pen",
+      "shell",
+      "coin",
+      "ring"
+    ],
+    "cf_answer": "coin"
+  }
+]
