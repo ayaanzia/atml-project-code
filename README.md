@@ -1,4 +1,4 @@
-# Where Disturbances Spread in a Looped Language Model
+# Latent Dynamics and Attention Routing in the Late Recurrent Loops of Looped LLMs
 
 Experiments on disturbance propagation in the frozen ByteDance Ouro-1.4B model. RQ1 examines latent-state dynamics; RQ2 tests attention routing and MLP contributions. The main protocol injects disturbances after loop 4 and observes loops 5–8 under ordinary recurrence and damping (`alpha=0.3`), using fixed GSM8K replays and synthetic two-hop prompts.
 
